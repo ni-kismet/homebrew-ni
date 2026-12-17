@@ -1,24 +1,24 @@
 class Slcli < Formula
   desc "SystemLink Integrator CLI: Manage SystemLink test plan templates and workflows"
   homepage "https://github.com/ni-kismet/systemlink-cli"
-  version "3.21.0"
+  version "3.22.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.21.0/slcli-macos-15-intel.tar.gz"
-      sha256 "d8079428701301dd4bbde78374ab61b277c37741aa3ee9f4ed1c340dd9fa456a"
+      url "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.22.0/slcli-macos-15-intel.tar.gz"
+      sha256 "bd2b8e791caa70d1bd9ba6e4c8fa7974291e460e8c6b42e0cbbe1a66810c5da9"
     end
 
     on_arm do
-      url "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.21.0/slcli-macos.tar.gz"
-      sha256 "5efb637f255e34f3453f1db369af33dcfc09e4fdcea96b88a8cfcc353b58e07a"
+      url "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.22.0/slcli-macos.tar.gz"
+      sha256 "b91be604332e73deed4551536698ae79228af3479d3333c5ad39043b266f1c57"
     end
   end
 
   on_linux do
-    url "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.21.0/slcli-linux.tar.gz"
-    sha256 "85dc0f5a575137328b009030b2c929e15f1cbd8adc0b78f432403b3c9ad3f82d"
+    url "https://github.com/ni-kismet/systemlink-cli/releases/download/v3.22.0/slcli-linux.tar.gz"
+    sha256 "8bfb2dc9dac5f265edae733442483f5d060aaf932c0d8ad80dd7acccfcd1d3e6"
   end
 
   def install
